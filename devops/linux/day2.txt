@@ -1,0 +1,84 @@
+######### Linux commonds ######
+ls: list the existing Files
+
+##create file commonds ##
+
+
+
+# (1)cat (concatinate)
+
+  work: 
+  1) create file:
+    cat > newfile.txt #create file
+       how are you  #   write your content #
+    ctrl+d # close the writing  
+
+  cat newfile.txt # to see the content 
+
+  cat >> newfile.txt # to add new content 
+  here is new content #add new content 
+  ctrl+d # close the writting 
+
+  2) concatinate  multiple file into single file 
+      cat file1 file2 > merged_file # to concatinate the file1 and file2 as new file merged_file
+
+  3) copy files from one to another 
+       cat file1  > file2 # copy file1 to file2
+
+  4) see the content of file(most used  commond for see content in a file)
+     cat file1 #see the content 
+     tac file1 # see content in reverse order(bottom to up)
+
+note: it cant edit the file 
+
+
+
+# (2) touch 
+ this is originally build to change the time stamp of a file.
+ Time Stamp of a file:
+    Access time: last time the file was open
+    Modify time: last time when content of a file was changed
+    chnage time: last time when meta data (name, location, size) was changed
+  
+
+  work: 
+  1) create empty file:
+      touch file1 #create empty file 
+  2)create multiple empty file:
+      touch file2 file3 file4 #create multiple commond
+  3) change all time stamp of a file:
+     touch file1 # chnage all its timestamp 
+      
+  4) change  single timestamp of a file:
+      touch -a # chnage access time
+      touch -m # chnage modify time 
+  5) see the file all timestamp:
+    stat file1 # see all the timestamp 
+
+
+    
+# (3) Vi editor
+-also called programmer text editor 
+-used for  edit all type of plain text file 
+-vi is available in all linux version wheres  nano is missing in some version of linux 
+
+some basic commond:
+ -> :w #to save
+ -> :wq or :x # save and quit 
+ -> :q #quit
+ -> :q! #force quit and dont save
+
+ 1) create a file :
+    vi file1 #create file1 and open editor menue
+     i   #press i to start the editing (inserting content)
+     esc #press to stop  inserting content 
+     :wq or :q ..etc or other commond # to quit and save the editing 
+    #  to see the file use other commonds like cat file1 
+     
+# (4) Nano 
+
+1) create file:
+  nano file1 #create new file 
+  write your content # start writing
+  ctrl+x # stop the writing 
+  y # yes to save the  file 

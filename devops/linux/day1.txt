@@ -1,0 +1,50 @@
+linux is kernal  user-> shell->kernal->user
+some terms in linux:
+1)root user ->(adminstartor)
+2) package ->(software)
+
+###file system hirarchy ##
+
+
+# in Windows :
+path style in window: C:\Users\Krishna\Documents\file.txt
+
+C:\
+├── Program Files\        → Installed apps (64-bit)
+├── Program Files (x86)\  → 32-bit apps
+├── Users\
+│   ├── Krishna\          → User folder
+│   │   ├── Desktop\
+│   │   ├── Downloads\
+│   │   ├── Documents\
+│   │   └── AppData\      → App settings (hidden)
+├── Windows\              → OS files
+├── Temp\
+
+# in linux 
+
+path style in linux: /home/krishna/desktop
+
+/      ---> root level 
+├── bin/        → Basic commands (ls, cp)
+├── boot/       → Boot loader files
+├── dev/        → Devices
+├── etc/        → Configuration files
+├── home/         (other user home )       
+│   ├── krishna/ → Your home folder
+│   │   ├── Desktop/
+│   │   ├── Downloads/
+│   │   └── Documents/
+├── lib/        → Libraries
+├── opt/        → Optional software
+├── proc/       → System info
+├── root/       → Root user home(adminstartor user home)
+├── tmp/        → Temporary files
+├── usr/         -> software are installed here 
+│   ├── bin/    → User commands
+│   └── lib/
+├── var/        → Logs & variable data
+
+
+   ####### AWS BASIC #######
+note:  sude su # super user  do switch (normal user to root(admin) user in aws)

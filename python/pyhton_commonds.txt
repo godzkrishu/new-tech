@@ -1,0 +1,17 @@
+///run programm
+python3 main.py /// run that file 
+
+
+
+//// create virtual enviroment
+python3 -m venv venv       /// create a virtul enviroment folder(where all dependency store)
+source venv/bin/activate  /// activate the venv file to store all the dependency there not globally 
+which python3 //// to check the venv is activated or not 
+
+
+
+
+
+
+////install pyhton package
+pip install fastapi // install the package 

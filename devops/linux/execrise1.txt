@@ -1,0 +1,157 @@
+
+
+# 🧪 Linux Practice Lab (With Command Type Hints)
+
+---
+
+## 🔹 SECTION 1: `ls` & `touch` Practice (Basic)
+
+**Command type:** `ls`, `touch`, `stat`
+
+1. Create a directory named **`linux_practice`**
+   → *Command type:* directory + listing
+
+2. Create empty files:
+
+   * `file1.txt`
+   * `file2.txt`
+   * `file3.txt`
+     → *Command type:* `touch`
+
+3. List all files in **long format**.
+   → *Command type:* `ls`
+
+4. Check timestamps of `file1.txt`.
+   → *Command type:* `stat`
+
+5. Update **only access time** of `file1.txt`.
+   → *Command type:* `touch`
+
+6. Update **only modify time** of `file2.txt`.
+   → *Command type:* `touch`
+
+---
+
+## 🔹 SECTION 2: `cat` Practice (Create, View, Append)
+
+**Command type:** `cat`
+
+7. Create a file named **`notes.txt`** and write 3 lines.
+
+8. Display the content of `notes.txt`.
+
+9. Append 2 new lines to `notes.txt`.
+
+10. View `notes.txt` in **reverse order**.
+
+11. Copy content of `notes.txt` into **`notes_copy.txt`**.
+
+12. Create two files:
+
+* `part1.txt`
+* `part2.txt`
+  Merge them into **`merged.txt`**.
+
+---
+
+## 🔹 SECTION 3: `vi` Editor Practice
+
+**Command type:** `vi`
+
+13. Create **`vi_notes.txt`** using vi.
+
+14. Insert a paragraph and save the file.
+
+15. Reopen `vi_notes.txt` and add one more line.
+
+16. Exit vi **without saving**.
+
+17. Force quit vi without saving changes.
+
+18. Open `vi_notes.txt` and confirm which changes were saved.
+
+---
+
+## 🔹 SECTION 4: `nano` Editor Practice
+
+**Command type:** `nano`
+
+19. Create **`nano_notes.txt`**.
+
+20. Write at least 5 lines.
+
+21. Save and exit nano.
+
+22. Reopen the file and modify one line.
+
+23. Exit nano **without saving**.
+
+24. Check whether the modification exists.
+
+---
+
+## 🔹 SECTION 5: Mixed Practice (`cat`, `touch`, `vi`, `nano`)
+
+**Command type:** mixed
+
+25. Create **`todo.txt`** and write tasks using:
+
+* first time → `cat`
+* second time → append using `cat`
+
+26. Create a backup file **`todo_backup.txt`**.
+
+27. Merge `todo.txt` and `todo_backup.txt` into **`todo_final.txt`**.
+
+28. Edit `todo_final.txt` using **vi** and add a summary.
+
+29. Edit the same file using **nano** and modify one task.
+
+---
+
+## 🔹 SECTION 6: Timestamp & Metadata Practice
+
+**Command type:** `touch`, `stat`
+
+30. Check timestamps of `todo.txt`.
+
+31. Modify content of `todo.txt` and observe changes.
+
+32. Rename `todo.txt` to **`daily_todo.txt`**.
+
+33. Identify which timestamp changed after renaming.
+
+34. Update all timestamps of `daily_todo.txt`.
+
+---
+
+## 🔹 SECTION 7: Real-World Challenge (No Help)
+
+**Command type:** your choice
+
+35. Create a file **`project_notes.txt`**.
+36. Add content in multiple steps.
+37. Create a backup copy.
+38. Merge original and backup into **`project_final.txt`**.
+39. View content from bottom to top.
+40. Edit using both vi and nano.
+
+---
+
+## 🔹 SECTION 8: Thinking + Interview Prep
+
+41. Which command is best for **quick file creation**?
+42. Which command cannot edit files but is heavily used?
+43. Which editor is always available on Linux?
+44. When would you prefer `nano` over `vi`?
+45. Which command changes timestamps without editing content?
+
+---
+
+### ✅ How to Use This
+
+* Practice **section-wise** for mastery
+* Practice **mixed sections** for confidence
+* Try explaining **why** you used a command
+
+

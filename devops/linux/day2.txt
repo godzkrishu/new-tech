@@ -1,5 +1,11 @@
 ######### Linux commonds ######
-ls: list the existing Files
+ls               # list files in current directory
+ls -l            # detailed list
+ls -a            # show hidden files
+mkdir   new_dir  #create new directory
+cd new_dir       #change directory
+pwd 		 # print working directory (print full path of current directory)
+ 
 
 ##create file commonds ##
 
